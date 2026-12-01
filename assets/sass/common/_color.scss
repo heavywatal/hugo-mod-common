@@ -2,5 +2,6 @@
   --background-color: oklch(80% 0 0deg / 0.25);
   --canvas: #fff;
   --canvas-text: oklch(from var(--link-text) l 0 h);
-  --link-text: oklch(38% 0.16 256deg);
+  --link-text: oklch(from var(--link-text-dark) 38% c h);
+  --link-text-dark: oklch(80% 0.16 256deg);
 }
